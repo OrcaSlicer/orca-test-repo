@@ -8821,6 +8821,19 @@
       "nullable": false
     },
     {
+      "key": "printer_asset_plugins",
+      "flag": "--printer-asset-plugins",
+      "type": "coStrings",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "",
+      "nullable": false
+    },
+    {
       "key": "printer_extruder_id",
       "flag": "--printer-extruder-id",
       "type": "coInts",
@@ -8883,6 +8896,19 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": null,
+      "nullable": false
+    },
+    {
+      "key": "printer_plugins",
+      "flag": "--printer-plugins",
+      "type": "coStrings",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "",
       "nullable": false
     },
     {
