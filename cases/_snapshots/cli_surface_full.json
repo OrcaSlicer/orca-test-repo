@@ -8821,6 +8821,19 @@
       "nullable": false
     },
     {
+      "key": "printer_asset_plugins",
+      "flag": "--printer-asset-plugins",
+      "type": "coStrings",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "",
+      "nullable": false
+    },
+    {
       "key": "printer_extruder_id",
       "flag": "--printer-extruder-id",
       "type": "coInts",
@@ -8883,6 +8896,19 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": null,
+      "nullable": false
+    },
+    {
+      "key": "printer_plugins",
+      "flag": "--printer-plugins",
+      "type": "coStrings",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "",
       "nullable": false
     },
     {
@@ -9142,6 +9168,71 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": "INITIAL_RAFT_LAYERS",
+      "nullable": false
+    },
+    {
+      "key": "range_spiral_finishing_flow_ratio",
+      "flag": "--range-spiral-finishing-flow-ratio",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": 1.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0",
+      "nullable": false
+    },
+    {
+      "key": "range_spiral_max_xy_smoothing",
+      "flag": "--range-spiral-max-xy-smoothing",
+      "type": "coFloatOrPercent",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": 1000.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "200, true",
+      "nullable": false
+    },
+    {
+      "key": "range_spiral_mode",
+      "flag": "--range-spiral-mode",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
+      "key": "range_spiral_mode_smooth",
+      "flag": "--range-spiral-mode-smooth",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
+      "key": "range_spiral_starting_flow_ratio",
+      "flag": "--range-spiral-starting-flow-ratio",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": 1.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0",
       "nullable": false
     },
     {
