@@ -806,6 +806,49 @@
       "nullable": false
     },
     {
+      "key": "bottom_surface_expansion",
+      "flag": "--bottom-surface-expansion",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0",
+      "nullable": false
+    },
+    {
+      "key": "bottom_surface_expansion_direction",
+      "flag": "--bottom-surface-expansion-direction",
+      "type": "coEnum",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [
+        "inward_and_outward",
+        "inward",
+        "outward"
+      ],
+      "enum_dynamic": false,
+      "default": null,
+      "nullable": false
+    },
+    {
+      "key": "bottom_surface_expansion_margin",
+      "flag": "--bottom-surface-expansion-margin",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": 10.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0",
+      "nullable": false
+    },
+    {
       "key": "bottom_surface_filament_id",
       "flag": "--bottom-surface-filament-id",
       "type": "coInt",
@@ -836,6 +879,19 @@
       "nullable": false
     },
     {
+      "key": "bottom_surface_global_fill",
+      "flag": "--bottom-surface-global-fill",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
       "key": "bottom_surface_pattern",
       "flag": "--bottom-surface-pattern",
       "type": "coEnum",
@@ -849,6 +905,7 @@
         "rectilinear",
         "alignedrectilinear",
         "concentric",
+        "contourconcentric",
         "spiralinset",
         "hilbertcurve",
         "archimedeanchords",
@@ -6209,6 +6266,7 @@
         "rectilinear",
         "alignedrectilinear",
         "concentric",
+        "contourconcentric",
         "spiralinset",
         "hilbertcurve",
         "archimedeanchords",
@@ -7806,6 +7864,19 @@
       ],
       "enum_dynamic": false,
       "default": "NozzleVolumeType::nvtStandard",
+      "nullable": false
+    },
+    {
+      "key": "only_one_wall_bottom",
+      "flag": "--only-one-wall-bottom",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
       "nullable": false
     },
     {
@@ -11963,6 +12034,19 @@
       "nullable": false
     },
     {
+      "key": "top_surface_global_fill",
+      "flag": "--top-surface-global-fill",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
       "key": "top_surface_jerk",
       "flag": "--top-surface-jerk",
       "type": "coFloats",
@@ -12002,6 +12086,7 @@
         "rectilinear",
         "alignedrectilinear",
         "concentric",
+        "contourconcentric",
         "spiralinset",
         "hilbertcurve",
         "archimedeanchords",
