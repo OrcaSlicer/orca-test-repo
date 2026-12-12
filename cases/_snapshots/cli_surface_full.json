@@ -3199,6 +3199,19 @@
       "nullable": false
     },
     {
+      "key": "filament_dev_value_count",
+      "flag": "--filament-dev-value-count",
+      "type": "coStrings",
+      "nocli": true,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "",
+      "nullable": false
+    },
+    {
       "key": "filament_diameter",
       "flag": "--filament-diameter",
       "type": "coFloats",
