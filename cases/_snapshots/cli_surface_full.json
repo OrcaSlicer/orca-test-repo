@@ -300,6 +300,19 @@
       "nullable": false
     },
     {
+      "key": "allow_overhang_speedup",
+      "flag": "--allow-overhang-speedup",
+      "type": "coBools",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": true
+    },
+    {
       "key": "allow_rotations",
       "flag": "--allow-rotations",
       "type": "coBool",
@@ -3196,6 +3209,19 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": "0",
+      "nullable": false
+    },
+    {
+      "key": "filament_dev_value_count",
+      "flag": "--filament-dev-value-count",
+      "type": "coStrings",
+      "nocli": true,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "",
       "nullable": false
     },
     {
@@ -8076,6 +8102,19 @@
       "enum_dynamic": false,
       "default": "",
       "nullable": false
+    },
+    {
+      "key": "overhang_0_4_speed",
+      "flag": "--overhang-0-4-speed",
+      "type": "coFloatsOrPercents",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "FloatOrPercent(0, false)",
+      "nullable": true
     },
     {
       "key": "overhang_1_4_speed",
@@ -13142,6 +13181,7 @@
     "adaptive_pressure_advance_model",
     "adaptive_pressure_advance_overhangs",
     "additional_cooling_fan_speed",
+    "allow_overhang_speedup",
     "bridge_acceleration",
     "bridge_speed",
     "bridge_volumetric_flow",
@@ -13250,6 +13290,7 @@
     "outer_wall_jerk",
     "outer_wall_speed",
     "outer_wall_volumetric_flow",
+    "overhang_0_4_speed",
     "overhang_1_4_speed",
     "overhang_2_4_speed",
     "overhang_3_4_speed",
