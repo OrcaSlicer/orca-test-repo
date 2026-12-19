@@ -339,6 +339,19 @@
       "nullable": false
     },
     {
+      "key": "ams_nozzle_idx",
+      "flag": "--ams-nozzle-idx",
+      "type": "coInts",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0",
+      "nullable": false
+    },
+    {
       "key": "area_fill",
       "flag": "--area-fill",
       "type": "coFloat",
@@ -1667,6 +1680,7 @@
         "High Flow",
         "Hybrid",
         "TPU High Flow",
+        "TPU285",
         "E3D High Flow",
         "Extra High Flow"
       ],
@@ -2678,6 +2692,32 @@
       "nullable": false
     },
     {
+      "key": "extruder_nozzle_diameter",
+      "flag": "--extruder-nozzle-diameter",
+      "type": "coFloats",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "",
+      "nullable": false
+    },
+    {
+      "key": "extruder_nozzle_slot",
+      "flag": "--extruder-nozzle-slot",
+      "type": "coInts",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "",
+      "nullable": false
+    },
+    {
       "key": "extruder_nozzle_stats",
       "flag": "--extruder-nozzle-stats",
       "type": "coStrings",
@@ -2702,6 +2742,7 @@
         "Standard",
         "High Flow",
         "TPU High Flow",
+        "TPU285",
         "E3D High Flow",
         "Extra High Flow"
       ],
@@ -2742,7 +2783,7 @@
       "nocli": false,
       "class": "PrintConfigDef",
       "min": 0.0,
-      "max": 1000.0,
+      "max": 214700.0,
       "enum_values": [],
       "enum_dynamic": false,
       "default": "0",
@@ -3238,6 +3279,19 @@
       "nullable": false
     },
     {
+      "key": "filament_diameter_map",
+      "flag": "--filament-diameter-map",
+      "type": "coStrings",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "",
+      "nullable": false
+    },
+    {
       "key": "filament_end_gcode",
       "flag": "--filament-end-gcode",
       "type": "coStrings",
@@ -3327,6 +3381,19 @@
       "enum_dynamic": false,
       "default": "0",
       "nullable": true
+    },
+    {
+      "key": "filament_idle_travel_cooling_enabled",
+      "flag": "--filament-idle-travel-cooling-enabled",
+      "type": "coBools",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "true",
+      "nullable": false
     },
     {
       "key": "filament_ids",
@@ -3764,6 +3831,19 @@
       "nullable": true
     },
     {
+      "key": "filament_prime_tower_speed_factor_curve",
+      "flag": "--filament-prime-tower-speed-factor-curve",
+      "type": "coStrings",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "\"\"",
+      "nullable": false
+    },
+    {
       "key": "filament_prime_volume",
       "flag": "--filament-prime-volume",
       "type": "coFloats",
@@ -4008,8 +4088,8 @@
       "type": "coFloats",
       "nocli": false,
       "class": "PrintConfigDef",
-      "min": 10.0,
-      "max": 18.0,
+      "min": 0.0,
+      "max": 100.0,
       "enum_values": [],
       "enum_dynamic": false,
       "default": null,
@@ -4405,6 +4485,19 @@
       "class": "PrintConfigDef",
       "min": null,
       "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0",
+      "nullable": false
+    },
+    {
+      "key": "fins_extrude_safe_temp",
+      "flag": "--fins-extrude-safe-temp",
+      "type": "coInts",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": 350.0,
       "enum_values": [],
       "enum_dynamic": false,
       "default": "0",
@@ -5237,6 +5330,19 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": "2",
+      "nullable": true
+    },
+    {
+      "key": "hotend_cooling_rate_on_rack",
+      "flag": "--hotend-cooling-rate-on-rack",
+      "type": "coFloats",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "ConfigOptionFloatsNullable::nil_value()",
       "nullable": true
     },
     {
@@ -7698,6 +7804,19 @@
       "nullable": false
     },
     {
+      "key": "multi_nozzle_diameter_mode",
+      "flag": "--multi-nozzle-diameter-mode",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
       "key": "no_check",
       "flag": "--no-check",
       "type": "coBool",
@@ -7885,6 +8004,7 @@
         "High Flow",
         "Hybrid",
         "TPU High Flow",
+        "TPU285",
         "E3D High Flow",
         "Extra High Flow"
       ],
@@ -8644,6 +8764,19 @@
       "nullable": false
     },
     {
+      "key": "prime_tower_acceleration",
+      "flag": "--prime-tower-acceleration",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0.",
+      "nullable": false
+    },
+    {
       "key": "prime_tower_brim_width",
       "flag": "--prime-tower-brim-width",
       "type": "coFloat",
@@ -8669,6 +8802,19 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": "false",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_feedrate_factor",
+      "flag": "--prime-tower-feedrate-factor",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.01,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "1.",
       "nullable": false
     },
     {
@@ -8698,6 +8844,165 @@
       "nullable": false
     },
     {
+      "key": "prime_tower_ironing_speed",
+      "flag": "--prime-tower-ironing-speed",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 1.0,
+      "max": 100.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "10.",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_line_ironing",
+      "flag": "--prime-tower-line-ironing",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "true",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_line_width",
+      "flag": "--prime-tower-line-width",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": 5.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0.",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_ramming_line_width",
+      "flag": "--prime-tower-ramming-line-width",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": 5.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0.",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_side_scrape",
+      "flag": "--prime-tower-side-scrape",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_side_scrape_along_length",
+      "flag": "--prime-tower-side-scrape-along-length",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": 50.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "2.",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_side_scrape_face",
+      "flag": "--prime-tower-side-scrape-face",
+      "type": "coEnum",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [
+        "left_right",
+        "front_back"
+      ],
+      "enum_dynamic": false,
+      "default": null,
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_side_scrape_height",
+      "flag": "--prime-tower-side-scrape-height",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.1,
+      "max": 10.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "1.5",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_side_scrape_length",
+      "flag": "--prime-tower-side-scrape-length",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.1,
+      "max": 20.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "2.",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_side_scrape_point_spacing",
+      "flag": "--prime-tower-side-scrape-point-spacing",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.5,
+      "max": 50.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "1.",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_side_scrape_speed",
+      "flag": "--prime-tower-side-scrape-speed",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 1.0,
+      "max": 2000.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "1400.",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_side_scrape_wall_gap",
+      "flag": "--prime-tower-side-scrape-wall-gap",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": -2.0,
+      "max": 10.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "0.2",
+      "nullable": false
+    },
+    {
       "key": "prime_tower_skip_points",
       "flag": "--prime-tower-skip-points",
       "type": "coBool",
@@ -8708,6 +9013,32 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": "true",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_tail_slowdown_volume",
+      "flag": "--prime-tower-tail-slowdown-volume",
+      "type": "coFloat",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "10",
+      "nullable": false
+    },
+    {
+      "key": "prime_tower_tail_speed_factor",
+      "flag": "--prime-tower-tail-speed-factor",
+      "type": "coPercent",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 10.0,
+      "max": 100.0,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "100",
       "nullable": false
     },
     {
@@ -8993,6 +9324,19 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": "",
+      "nullable": false
+    },
+    {
+      "key": "printer_nozzle_diameter_mode",
+      "flag": "--printer-nozzle-diameter-mode",
+      "type": "coString",
+      "nocli": true,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "\"\"",
       "nullable": false
     },
     {
@@ -9655,8 +9999,8 @@
       "type": "coFloats",
       "nocli": false,
       "class": "PrintConfigDef",
-      "min": 10.0,
-      "max": 18.0,
+      "min": 0.0,
+      "max": 100.0,
       "enum_values": [],
       "enum_dynamic": false,
       "default": "18",
@@ -13241,6 +13585,7 @@
     "gap_infill_speed",
     "gap_infill_volumetric_flow",
     "hotend_cooling_rate",
+    "hotend_cooling_rate_on_rack",
     "hotend_heating_rate",
     "infill_jerk",
     "initial_layer_acceleration",
