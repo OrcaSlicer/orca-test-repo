@@ -1058,9 +1058,13 @@
       "min": null,
       "max": null,
       "enum_values": [
+        "auto",
         "rectilinear",
+        "onewayrectilinear",
         "contourconcentric",
-        "spiralinset"
+        "spiralinset",
+        "wave",
+        "wavezigzag"
       ],
       "enum_dynamic": false,
       "default": null,
@@ -1281,6 +1285,27 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": "false",
+      "nullable": false
+    },
+    {
+      "key": "cantilever_bridge_pattern",
+      "flag": "--cantilever-bridge-pattern",
+      "type": "coEnum",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [
+        "auto",
+        "rectilinear",
+        "onewayrectilinear",
+        "contourconcentric",
+        "spiralinset",
+        "wave",
+        "wavezigzag"
+      ],
+      "enum_dynamic": false,
+      "default": null,
       "nullable": false
     },
     {
@@ -4561,6 +4586,19 @@
       "enum_values": [],
       "enum_dynamic": false,
       "default": "1",
+      "nullable": false
+    },
+    {
+      "key": "first_layer_infill_first",
+      "flag": "--first-layer-infill-first",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
       "nullable": false
     },
     {
@@ -10982,9 +11020,9 @@
         "lateral-honeycomb",
         "lateral-lattice",
         "crosshatch",
+        "gyroid",
         "tpmsd",
         "tpmsfk",
-        "gyroid",
         "concentric",
         "hilbertcurve",
         "archimedeanchords",
@@ -12171,6 +12209,19 @@
       "nullable": false
     },
     {
+      "key": "thick_wave_bridges",
+      "flag": "--thick-wave-bridges",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "true",
+      "nullable": false
+    },
+    {
       "key": "thumbnails",
       "flag": "--thumbnails",
       "type": "coString",
@@ -13096,6 +13147,19 @@
       "nullable": false
     },
     {
+      "key": "wave_bridge_speed",
+      "flag": "--wave-bridge-speed",
+      "type": "coFloatsOrPercents",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 1.0,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "FloatOrPercent(7, false)",
+      "nullable": true
+    },
+    {
       "key": "wipe",
       "flag": "--wipe",
       "type": "coBools",
@@ -13742,6 +13806,7 @@
     "travel_speed",
     "travel_speed_z",
     "volumetric_speed_coefficients",
+    "wave_bridge_speed",
     "wipe",
     "wipe_distance",
     "z_hop",
