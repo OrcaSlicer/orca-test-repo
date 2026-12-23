@@ -5062,6 +5062,19 @@
       "nullable": false
     },
     {
+      "key": "gcode_overhangs",
+      "flag": "--gcode-overhangs",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
       "key": "gcode_skip_config_block",
       "flag": "--gcode-skip-config-block",
       "type": "coBool",
