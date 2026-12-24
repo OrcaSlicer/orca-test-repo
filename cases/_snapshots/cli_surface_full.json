@@ -12348,6 +12348,19 @@
       "nullable": false
     },
     {
+      "key": "toolchange_cyclic_reduce_purge",
+      "flag": "--toolchange-cyclic-reduce-purge",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
       "key": "toolchange_ordering",
       "flag": "--toolchange-ordering",
       "type": "coEnum",
