@@ -12118,6 +12118,19 @@
       "nullable": false
     },
     {
+      "key": "sync_auxiliary_fan_to_second_fan",
+      "flag": "--sync-auxiliary-fan-to-second-fan",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
       "key": "temperature_vitrification",
       "flag": "--temperature-vitrification",
       "type": "coInts",
