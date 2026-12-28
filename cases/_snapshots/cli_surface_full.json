@@ -8485,6 +8485,19 @@
       "nullable": false
     },
     {
+      "key": "overhang_totally_speed",
+      "flag": "--overhang-totally-speed",
+      "type": "coFloatsOrPercents",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": 0.0,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "FloatOrPercent(0, false)",
+      "nullable": true
+    },
+    {
       "key": "pad_around_object",
       "flag": "--pad-around-object",
       "type": "coBool",
@@ -13803,6 +13816,7 @@
     "overhang_2_4_speed",
     "overhang_3_4_speed",
     "overhang_4_4_speed",
+    "overhang_totally_speed",
     "pressure_advance",
     "print_extruder_id",
     "print_extruder_variant",
