@@ -13160,6 +13160,19 @@
       "nullable": false
     },
     {
+      "key": "wall_sharp_inner_corners",
+      "flag": "--wall-sharp-inner-corners",
+      "type": "coBool",
+      "nocli": false,
+      "class": "PrintConfigDef",
+      "min": null,
+      "max": null,
+      "enum_values": [],
+      "enum_dynamic": false,
+      "default": "false",
+      "nullable": false
+    },
+    {
       "key": "wall_transition_angle",
       "flag": "--wall-transition-angle",
       "type": "coFloat",
